@@ -129,11 +129,9 @@ We assume a typical clip length of about **15 seconds** when calculating watch-t
 
 ## Assumptions
 
-- **Re-submitting the same `campaign_id` overwrites the saved leaderboard** — there's no history/versioning, only the latest snapshot is kept. 
+- **Re-submitting the same `campaign_id` overwrites the saved leaderboard**; there's no history/versioning, only the latest snapshot is kept. 
 - **Negative or malformed engagement values are clamped to 0** rather than rejected, so one bad field doesn't 400 the whole batch.
-- **Duplicate `clip_id`s within the same request aren't de-duplicated** — each entry is scored and ranked independently. Assumed the caller sends one row per clip.
-- **Malformed JSON request bodies return a clean `400`** (`{"error": "invalid JSON body"}`) instead of leaking Express's default stack trace — added after testing the failure path.
-
+- **Malformed JSON request bodies return a clean `400`** (`{"error": "invalid JSON body"}`) instead of leaking Express's default stack trace. 
 ---
 
 ## What's different from the starter version
