@@ -111,7 +111,7 @@ Returns the latest saved leaderboard for a campaign.
 
 ## How scoring works
 
-I went ahead and logged the views in the scoring formula to make the other metrics more important. 
+I went ahead and used  log10(views) to dampen its impact in the scoring formula to make the other metrics more important. 
 
 Instead, it uses engagement rates, with shares having more importance, then watch-through, then likes.
 
