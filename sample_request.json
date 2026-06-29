@@ -1,0 +1,9 @@
+{
+  "campaign_id": "vinamilk_launch",
+  "brand": "Vinamilk",
+  "clips": [
+    { "clip_id": "clip_4f2a9c", "player_id": "9912831", "engagement": { "views": 5200, "likes": 410, "shares": 230, "avg_watch_time_seconds": 7.1 } },
+    { "clip_id": "clip_88b1de", "player_id": "7741022", "engagement": { "views": 9100, "likes": 300, "shares": 60, "avg_watch_time_seconds": 4.2 } },
+    { "clip_id": "clip_1a0f57", "player_id": "5563918", "engagement": { "views": 3000, "likes": 520, "shares": 410, "avg_watch_time_seconds": 9.4 } }
+  ]
+}

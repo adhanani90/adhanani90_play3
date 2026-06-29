@@ -1,0 +1,12 @@
+{
+    "name": "adhanani90_play3",
+    "version": "1.0.0",
+    "description": "PLAY3 REELS Build challenge - Track B",
+    "private": true,
+    "type": "module",
+    "engines": {"node": ">= 20.6.0"},
+    "scripts": {
+        "start": "node --env-file=.env server.js"    
+},
+    "dependencies": { "express": "^4.19.2" }
+}
