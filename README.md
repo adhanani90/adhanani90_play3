@@ -131,7 +131,8 @@ We assume a typical clip length of about **15 seconds** when calculating watch-t
 
 - **Re-submitting the same `campaign_id` overwrites the saved leaderboard**; there's no history/versioning, only the latest snapshot is kept. 
 - **Negative or malformed engagement values are clamped to 0** rather than rejected, so one bad field doesn't 400 the whole batch.
-- **Malformed JSON request bodies return a clean `400`** (`{"error": "invalid JSON body"}`) instead of leaking Express's default stack trace. 
+- **Malformed JSON request bodies return a clean `400`** (`{"error": "invalid JSON body"}`) instead of leaking Express's default stack trace.
+- **The average reel is 15 seconds long** 
 ---
 
 ## What's different from the starter version
